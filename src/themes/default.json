@@ -1,0 +1,48 @@
+{
+  "id": "default",
+  "gameName": "GameGuide AI",
+  "colors": {
+    "primary": "#1A1A2E",
+    "secondary": "#16213E",
+    "accent": "#6C3CE1",
+    "background": "#0A0A1A",
+    "surface": "#1E1E3A",
+    "text": "#E0E0E0",
+    "textMuted": "#9E9E9E",
+    "border": "#2A2A4A",
+    "chatBubbleUser": "#6C3CE1",
+    "chatBubbleAI": "#1E1E3A"
+  },
+  "fonts": {
+    "heading": "Geist",
+    "body": "Geist"
+  },
+  "particles": {
+    "type": "stardust",
+    "color": "#B39DDB",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A0A1A 0%, #1A1A2E 50%, #0D0D2B 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "12px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(108, 60, 225, 0.4)"
+  },
+  "transitions": {
+    "type": "dissolve",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "General",
+    "tags": ["ai", "gaming", "assistant"],
+    "wikiUrl": ""
+  }
+}

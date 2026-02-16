@@ -1,0 +1,48 @@
+{
+  "id": "minecraft",
+  "gameName": "Minecraft",
+  "colors": {
+    "background": "#1A1410",
+    "primary": "#2D2418",
+    "secondary": "#3D3020",
+    "surface": "#2A2218",
+    "accent": "#7CB342",
+    "text": "#E8D8C0",
+    "textMuted": "#8B7B63",
+    "border": "#4A3A28",
+    "chatBubbleUser": "#7CB342",
+    "chatBubbleAI": "#2A2218"
+  },
+  "fonts": {
+    "heading": "Press Start 2P",
+    "body": "VT323"
+  },
+  "particles": {
+    "type": "blocks",
+    "color": "#7CB342",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #1A1410 0%, #2D2418 50%, #3D3020 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "0px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(124,179,66,0.4)"
+  },
+  "transitions": {
+    "type": "dissolve",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Survival",
+    "tags": ["survival", "sandbox", "building"],
+    "wikiUrl": "https://minecraft.fandom.com/wiki/Minecraft_Wiki"
+  }
+}

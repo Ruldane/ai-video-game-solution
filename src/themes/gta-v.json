@@ -1,0 +1,48 @@
+{
+  "id": "gta-v",
+  "gameName": "Grand Theft Auto V",
+  "colors": {
+    "background": "#080A0D",
+    "primary": "#101418",
+    "secondary": "#182028",
+    "surface": "#141A22",
+    "accent": "#8BC34A",
+    "text": "#D0D8E0",
+    "textMuted": "#6888A0",
+    "border": "#202830",
+    "chatBubbleUser": "#8BC34A",
+    "chatBubbleAI": "#141A22"
+  },
+  "fonts": {
+    "heading": "Oswald",
+    "body": "Roboto"
+  },
+  "particles": {
+    "type": "rain",
+    "color": "#8BC34A",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #080A0D 0%, #101418 50%, #182028 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "4px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(139,195,74,0.4)"
+  },
+  "transitions": {
+    "type": "glitch",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Action Adventure",
+    "tags": ["action", "open-world", "crime"],
+    "wikiUrl": "https://gta.fandom.com/wiki/Grand_Theft_Auto_V"
+  }
+}

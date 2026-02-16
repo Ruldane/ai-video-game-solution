@@ -1,0 +1,48 @@
+{
+  "id": "god-of-war",
+  "gameName": "God of War",
+  "colors": {
+    "background": "#0D0808",
+    "primary": "#1A0E0E",
+    "secondary": "#2D1818",
+    "surface": "#1A1010",
+    "accent": "#B71C1C",
+    "text": "#D0C0B0",
+    "textMuted": "#8B7B6B",
+    "border": "#3D2020",
+    "chatBubbleUser": "#B71C1C",
+    "chatBubbleAI": "#1A1010"
+  },
+  "fonts": {
+    "heading": "Cinzel",
+    "body": "Roboto Slab"
+  },
+  "particles": {
+    "type": "snow",
+    "color": "#B71C1C",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0D0808 0%, #1A0E0E 50%, #2D1818 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "6px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(183,28,28,0.4)"
+  },
+  "transitions": {
+    "type": "fade",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Action Adventure",
+    "tags": ["action", "adventure", "mythology"],
+    "wikiUrl": "https://godofwar.fandom.com/wiki/God_of_War_Wiki"
+  }
+}

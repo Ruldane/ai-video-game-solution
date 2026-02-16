@@ -1,0 +1,48 @@
+{
+  "id": "zelda",
+  "gameName": "The Legend of Zelda",
+  "colors": {
+    "background": "#0A1A0A",
+    "primary": "#1B2D1B",
+    "secondary": "#0D2818",
+    "surface": "#1A2E1A",
+    "accent": "#4CAF50",
+    "text": "#E0F0E0",
+    "textMuted": "#7DA07D",
+    "border": "#2A4A2A",
+    "chatBubbleUser": "#4CAF50",
+    "chatBubbleAI": "#1A2E1A"
+  },
+  "fonts": {
+    "heading": "Metamorphous",
+    "body": "Nunito"
+  },
+  "particles": {
+    "type": "sparkles",
+    "color": "#4CAF50",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A1A0A 0%, #1B2D1B 50%, #0D2818 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "16px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(76,175,80,0.4)"
+  },
+  "transitions": {
+    "type": "portal",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Action Adventure",
+    "tags": ["adventure", "puzzle", "rpg"],
+    "wikiUrl": "https://zelda.fandom.com/wiki/Main_Page"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "skyrim",
+  "gameName": "The Elder Scrolls V: Skyrim",
+  "colors": {
+    "background": "#0D1014",
+    "primary": "#1A1E24",
+    "secondary": "#141820",
+    "surface": "#1E2228",
+    "accent": "#90A4AE",
+    "text": "#C8D0D8",
+    "textMuted": "#708090",
+    "border": "#2A3040",
+    "chatBubbleUser": "#90A4AE",
+    "chatBubbleAI": "#1E2228"
+  },
+  "fonts": {
+    "heading": "Metamorphous",
+    "body": "Crimson Text"
+  },
+  "particles": {
+    "type": "snow",
+    "color": "#90A4AE",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0D1014 0%, #1A1E24 50%, #141820 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "4px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(144,164,174,0.4)"
+  },
+  "transitions": {
+    "type": "fade",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Action RPG",
+    "tags": ["rpg", "open-world", "fantasy"],
+    "wikiUrl": "https://elderscrolls.fandom.com/wiki/Skyrim"
+  }
+}

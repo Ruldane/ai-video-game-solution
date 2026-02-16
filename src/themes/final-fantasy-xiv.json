@@ -1,0 +1,48 @@
+{
+  "id": "final-fantasy-xiv",
+  "gameName": "Final Fantasy XIV",
+  "colors": {
+    "background": "#0A0A18",
+    "primary": "#1A1A30",
+    "secondary": "#141428",
+    "surface": "#1E1E38",
+    "accent": "#7C4DFF",
+    "text": "#D0D0F0",
+    "textMuted": "#8080B0",
+    "border": "#2A2A50",
+    "chatBubbleUser": "#7C4DFF",
+    "chatBubbleAI": "#1E1E38"
+  },
+  "fonts": {
+    "heading": "Cinzel Decorative",
+    "body": "Lato"
+  },
+  "particles": {
+    "type": "crystal-shards",
+    "color": "#7C4DFF",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A0A18 0%, #1A1A30 50%, #141428 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "10px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(124,77,255,0.4)"
+  },
+  "transitions": {
+    "type": "portal",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "MMORPG",
+    "tags": ["rpg", "mmo", "fantasy"],
+    "wikiUrl": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIV"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "rimworld",
+  "gameName": "RimWorld",
+  "colors": {
+    "background": "#121008",
+    "primary": "#1E1A10",
+    "secondary": "#2A2418",
+    "surface": "#1E1810",
+    "accent": "#8D6E63",
+    "text": "#D8D0C0",
+    "textMuted": "#908068",
+    "border": "#3A3020",
+    "chatBubbleUser": "#8D6E63",
+    "chatBubbleAI": "#1E1810"
+  },
+  "fonts": {
+    "heading": "Share Tech Mono",
+    "body": "Source Sans Pro"
+  },
+  "particles": {
+    "type": "dust",
+    "color": "#8D6E63",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #121008 0%, #1E1A10 50%, #2A2418 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "4px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(141,110,99,0.4)"
+  },
+  "transitions": {
+    "type": "dissolve",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Strategy",
+    "tags": ["strategy", "simulation", "colony-sim"],
+    "wikiUrl": "https://rimworldwiki.com/"
+  }
+}

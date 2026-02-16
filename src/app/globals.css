@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-primary: #1A1A2E;
+  --color-secondary: #16213E;
+  --color-accent: #6C3CE1;
+  --color-background: #0A0A1A;
+  --color-surface: #1E1E3A;
+  --color-text: #E0E0E0;
+  --color-text-muted: #9E9E9E;
+  --color-border: #2A2A4A;
+  --color-chat-user: #6C3CE1;
+  --color-chat-ai: #1E1E3A;
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Outfit', sans-serif;
+  --border-radius: 12px;
+  --glow-color: rgba(108, 60, 225, 0.4);
+  transition: color 300ms ease, background-color 300ms ease, border-color 300ms ease;
+}
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-text);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body), sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ── Scrollbar Styling ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* ── Selection Styling ── */
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+/* ── Aurora Background Animation ── */
+@keyframes aurora {
+  0% { background-position: 0% 50%; }
+  25% { background-position: 50% 100%; }
+  50% { background-position: 100% 50%; }
+  75% { background-position: 50% 0%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ── Text Gradient Shimmer ── */
+@keyframes shimmer-text {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+/* ── Float Animation ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  33% { transform: translateY(-12px) rotate(1deg); }
+  66% { transform: translateY(-6px) rotate(-1deg); }
+}
+
+@keyframes float-reverse {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  33% { transform: translateY(8px) rotate(-1deg); }
+  66% { transform: translateY(-8px) rotate(1deg); }
+}
+
+/* ── Glow Pulse ── */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 15px var(--glow-color), 0 0 30px transparent;
+  }
+  50% {
+    box-shadow: 0 0 25px var(--glow-color), 0 0 50px var(--glow-color);
+  }
+}
+
+/* ── Logo Pulse (Enhanced) ── */
+@keyframes logoPulse {
+  0%, 100% {
+    text-shadow: 0 0 8px var(--color-accent), 0 0 2px var(--glow-color);
+    filter: brightness(1);
+  }
+  50% {
+    text-shadow: 0 0 20px var(--color-accent), 0 0 40px var(--glow-color), 0 0 60px var(--glow-color);
+    filter: brightness(1.15);
+  }
+}
+
+/* ── Blink cursor ── */
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ── Skeleton Shimmer ── */
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ── Bounce for typing indicator ── */
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-6px); }
+}
+
+/* ── Shake for error ── */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+
+/* ── Spin-in for orbs ── */
+@keyframes orb-drift {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.6; }
+  25% { transform: translate(30px, -20px) scale(1.1); opacity: 0.8; }
+  50% { transform: translate(-10px, -30px) scale(0.95); opacity: 0.5; }
+  75% { transform: translate(-20px, 10px) scale(1.05); opacity: 0.7; }
+}
+
+/* ── Reveal from below ── */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.97);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+/* ── Card holographic sheen ── */
+@keyframes holo-sheen {
+  0% { background-position: -100% -100%; }
+  50% { background-position: 200% 200%; }
+  100% { background-position: -100% -100%; }
+}
+
+/* ── Entrance stagger helper ── */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Border glow rotate ── */
+@keyframes border-glow-rotate {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* ── Sparkle pop ── */
+@keyframes sparkle {
+  0%, 100% { transform: scale(0) rotate(0deg); opacity: 0; }
+  50% { transform: scale(1) rotate(180deg); opacity: 1; }
+}
+
+/* ── Magical noise grain overlay (via pseudo-element) ── */
+.noise-overlay::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+  mix-blend-mode: overlay;
+}

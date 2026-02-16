@@ -1,0 +1,48 @@
+{
+  "id": "animal-crossing",
+  "gameName": "Animal Crossing",
+  "colors": {
+    "background": "#F5F0E0",
+    "primary": "#E8E0D0",
+    "secondary": "#D8D0C0",
+    "surface": "#EDE5D5",
+    "accent": "#81C784",
+    "text": "#3E3830",
+    "textMuted": "#7A7068",
+    "border": "#C8C0B0",
+    "chatBubbleUser": "#81C784",
+    "chatBubbleAI": "#EDE5D5"
+  },
+  "fonts": {
+    "heading": "Fredoka One",
+    "body": "Nunito"
+  },
+  "particles": {
+    "type": "leaves",
+    "color": "#81C784",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #F5F0E0 0%, #E8E0D0 50%, #D8D0C0 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "24px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(129,199,132,0.4)"
+  },
+  "transitions": {
+    "type": "fade",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Simulation",
+    "tags": ["simulation", "social", "relaxing"],
+    "wikiUrl": "https://animalcrossing.fandom.com/wiki/Animal_Crossing_Wiki"
+  }
+}

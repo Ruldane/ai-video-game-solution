@@ -1,0 +1,48 @@
+{
+  "id": "persona-5",
+  "gameName": "Persona 5",
+  "colors": {
+    "background": "#0A0A0A",
+    "primary": "#1A0A0A",
+    "secondary": "#2D0A0A",
+    "surface": "#1A1010",
+    "accent": "#FF0000",
+    "text": "#FFFFFF",
+    "textMuted": "#A0A0A0",
+    "border": "#3D1010",
+    "chatBubbleUser": "#FF0000",
+    "chatBubbleAI": "#1A1010"
+  },
+  "fonts": {
+    "heading": "Anton",
+    "body": "Roboto"
+  },
+  "particles": {
+    "type": "confetti",
+    "color": "#FF0000",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A0A0A 0%, #1A0A0A 50%, #2D0A0A 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "0px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(255,0,0,0.5)"
+  },
+  "transitions": {
+    "type": "glitch",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "JRPG",
+    "tags": ["rpg", "jrpg", "social-sim"],
+    "wikiUrl": "https://megamitensei.fandom.com/wiki/Persona_5"
+  }
+}

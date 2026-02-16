@@ -1,0 +1,48 @@
+{
+  "id": "league-of-legends",
+  "gameName": "League of Legends",
+  "colors": {
+    "background": "#091428",
+    "primary": "#0A1428",
+    "secondary": "#0A2540",
+    "surface": "#1E2328",
+    "accent": "#C89B3C",
+    "text": "#C8AA6E",
+    "textMuted": "#785A28",
+    "border": "#1E2328",
+    "chatBubbleUser": "#C89B3C",
+    "chatBubbleAI": "#1E2328"
+  },
+  "fonts": {
+    "heading": "Cinzel",
+    "body": "Spiegel"
+  },
+  "particles": {
+    "type": "sparkles",
+    "color": "#C89B3C",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #091428 0%, #0A1428 50%, #0A2540 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "4px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(200,155,60,0.4)"
+  },
+  "transitions": {
+    "type": "portal",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "MOBA",
+    "tags": ["moba", "strategy", "competitive"],
+    "wikiUrl": "https://leagueoflegends.fandom.com/wiki/League_of_Legends_Wiki"
+  }
+}

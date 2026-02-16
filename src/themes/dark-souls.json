@@ -1,0 +1,48 @@
+{
+  "id": "dark-souls",
+  "gameName": "Dark Souls",
+  "colors": {
+    "background": "#0D0D0D",
+    "primary": "#1A0A0A",
+    "secondary": "#2D1B1B",
+    "surface": "#1A1111",
+    "accent": "#E94560",
+    "text": "#D4C4B0",
+    "textMuted": "#8B7355",
+    "border": "#3D2222",
+    "chatBubbleUser": "#E94560",
+    "chatBubbleAI": "#1A1111"
+  },
+  "fonts": {
+    "heading": "Cinzel",
+    "body": "Lora"
+  },
+  "particles": {
+    "type": "embers",
+    "color": "#E94560",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0D0D0D 0%, #1A0A0A 50%, #2D1B1B 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "4px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(233,69,96,0.4)"
+  },
+  "transitions": {
+    "type": "fade",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Action RPG",
+    "tags": ["rpg", "action", "souls-like"],
+    "wikiUrl": "https://darksouls.fandom.com/wiki/Dark_Souls_Wiki"
+  }
+}

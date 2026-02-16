@@ -1,0 +1,48 @@
+{
+  "id": "pokemon",
+  "gameName": "Pokemon",
+  "colors": {
+    "background": "#0A0A18",
+    "primary": "#1A1A30",
+    "secondary": "#0D1828",
+    "surface": "#1A1E30",
+    "accent": "#FFD600",
+    "text": "#E0E8F0",
+    "textMuted": "#7888A8",
+    "border": "#2A3048",
+    "chatBubbleUser": "#FFD600",
+    "chatBubbleAI": "#1A1E30"
+  },
+  "fonts": {
+    "heading": "Bungee",
+    "body": "Nunito"
+  },
+  "particles": {
+    "type": "sparkles",
+    "color": "#FFD600",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A0A18 0%, #1A1A30 50%, #0D1828 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "20px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(255,214,0,0.4)"
+  },
+  "transitions": {
+    "type": "dissolve",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "RPG",
+    "tags": ["rpg", "adventure", "creature-collector"],
+    "wikiUrl": "https://pokemon.fandom.com/wiki/Pokemon_Wiki"
+  }
+}

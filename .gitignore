@@ -36,6 +36,16 @@ yarn-error.log*
 # vercel
 .vercel
 
+# playwright
+/playwright-report/
+/test-results/
+.playwright-mcp/
+
+# AI / LLM artifacts
+prd.json
+progress.txt
+archive/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

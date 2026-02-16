@@ -1,0 +1,48 @@
+{
+  "id": "hades",
+  "gameName": "Hades",
+  "colors": {
+    "background": "#120808",
+    "primary": "#1E0E0E",
+    "secondary": "#2D1414",
+    "surface": "#1E1010",
+    "accent": "#FF5722",
+    "text": "#E8D0C0",
+    "textMuted": "#A08060",
+    "border": "#3D2020",
+    "chatBubbleUser": "#FF5722",
+    "chatBubbleAI": "#1E1010"
+  },
+  "fonts": {
+    "heading": "Cinzel",
+    "body": "Alegreya"
+  },
+  "particles": {
+    "type": "fire-wisps",
+    "color": "#FF5722",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #120808 0%, #1E0E0E 50%, #2D1414 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "8px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(255,87,34,0.4)"
+  },
+  "transitions": {
+    "type": "portal",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Roguelike",
+    "tags": ["roguelike", "action", "mythology"],
+    "wikiUrl": "https://hades.fandom.com/wiki/Hades_Wiki"
+  }
+}

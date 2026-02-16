@@ -1,0 +1,48 @@
+{
+  "id": "stardew-valley",
+  "gameName": "Stardew Valley",
+  "colors": {
+    "background": "#1A1408",
+    "primary": "#2D2410",
+    "secondary": "#3A2E18",
+    "surface": "#2A2010",
+    "accent": "#FF9800",
+    "text": "#F0E0C0",
+    "textMuted": "#B09060",
+    "border": "#4A3A20",
+    "chatBubbleUser": "#FF9800",
+    "chatBubbleAI": "#2A2010"
+  },
+  "fonts": {
+    "heading": "Fredoka One",
+    "body": "Nunito"
+  },
+  "particles": {
+    "type": "fireflies",
+    "color": "#FF9800",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #1A1408 0%, #2D2410 50%, #3A2E18 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "16px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(255,152,0,0.4)"
+  },
+  "transitions": {
+    "type": "fade",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Simulation",
+    "tags": ["simulation", "farming", "rpg"],
+    "wikiUrl": "https://stardewvalleywiki.com/"
+  }
+}

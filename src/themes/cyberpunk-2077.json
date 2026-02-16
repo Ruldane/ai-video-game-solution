@@ -1,0 +1,48 @@
+{
+  "id": "cyberpunk-2077",
+  "gameName": "Cyberpunk 2077",
+  "colors": {
+    "background": "#0A0A12",
+    "primary": "#1A0A2E",
+    "secondary": "#0D1B2D",
+    "surface": "#1E1A2E",
+    "accent": "#00FFFF",
+    "text": "#00FFFF",
+    "textMuted": "#6B8E8E",
+    "border": "#2A2A4E",
+    "chatBubbleUser": "#FF0055",
+    "chatBubbleAI": "#1E1A2E"
+  },
+  "fonts": {
+    "heading": "Orbitron",
+    "body": "Rajdhani"
+  },
+  "particles": {
+    "type": "digital-rain",
+    "color": "#00FFFF",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A0A12 0%, #1A0A2E 50%, #0D1B2D 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "2px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(0,255,255,0.4)"
+  },
+  "transitions": {
+    "type": "glitch",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Action RPG",
+    "tags": ["rpg", "open-world", "sci-fi"],
+    "wikiUrl": "https://cyberpunk.fandom.com/wiki/Cyberpunk_Wiki"
+  }
+}

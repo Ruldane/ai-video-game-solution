@@ -1,0 +1,48 @@
+{
+  "id": "valorant",
+  "gameName": "Valorant",
+  "colors": {
+    "background": "#0A0C10",
+    "primary": "#141820",
+    "secondary": "#0D1218",
+    "surface": "#1A1E28",
+    "accent": "#FF4655",
+    "text": "#ECE8E1",
+    "textMuted": "#888078",
+    "border": "#2A2E38",
+    "chatBubbleUser": "#FF4655",
+    "chatBubbleAI": "#1A1E28"
+  },
+  "fonts": {
+    "heading": "Oswald",
+    "body": "Rajdhani"
+  },
+  "particles": {
+    "type": "dust",
+    "color": "#FF4655",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A0C10 0%, #141820 50%, #0D1218 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "2px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(255,70,85,0.4)"
+  },
+  "transitions": {
+    "type": "glitch",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "FPS",
+    "tags": ["fps", "tactical-shooter", "competitive"],
+    "wikiUrl": "https://valorant.fandom.com/wiki/VALORANT_Wiki"
+  }
+}

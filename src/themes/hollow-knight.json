@@ -1,0 +1,48 @@
+{
+  "id": "hollow-knight",
+  "gameName": "Hollow Knight",
+  "colors": {
+    "background": "#0A0E18",
+    "primary": "#141828",
+    "secondary": "#0D1220",
+    "surface": "#1A1E30",
+    "accent": "#5C6BC0",
+    "text": "#C0C8E0",
+    "textMuted": "#6B7394",
+    "border": "#2A2E48",
+    "chatBubbleUser": "#5C6BC0",
+    "chatBubbleAI": "#1A1E30"
+  },
+  "fonts": {
+    "heading": "Cinzel Decorative",
+    "body": "Quicksand"
+  },
+  "particles": {
+    "type": "spores",
+    "color": "#5C6BC0",
+    "count": 150,
+    "speed": 0.5,
+    "size": 2
+  },
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #0A0E18 0%, #141828 50%, #0D1220 100%)",
+    "overlayOpacity": 0.3
+  },
+  "ui": {
+    "borderRadius": "20px",
+    "buttonStyle": "rounded",
+    "inputStyle": "rounded",
+    "cardStyle": "glass",
+    "glowColor": "rgba(92,107,192,0.4)"
+  },
+  "transitions": {
+    "type": "dissolve",
+    "duration": 800
+  },
+  "metadata": {
+    "genre": "Metroidvania",
+    "tags": ["platformer", "metroidvania", "indie"],
+    "wikiUrl": "https://hollowknight.fandom.com/wiki/Hollow_Knight_Wiki"
+  }
+}
